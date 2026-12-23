@@ -4,7 +4,7 @@ Airline-Wirtschaftssimulation in 3D, direkt im Browser: **[Jetzt spielen](https:
 
 ![Der Flughafen](vorschau.jpg)
 
-Sie gründen eine Airline, laufen durch Ihren Flughafen und verhandeln in zwölf Büros: Aufträge annehmen, Strecken kaufen, Flugzeuge anschaffen, Crews einstellen, Kerosin bunkern. Drei Rivalen haben etwas dagegen.
+Sie gründen eine Airline, laufen durch Ihren Flughafen und verhandeln in dreizehn Büros: Aufträge annehmen, Strecken kaufen, Flugzeuge anschaffen, Crews einstellen, Kerosin bunkern. Drei Rivalen haben etwas dagegen.
 
 ## Steuerung
 
